@@ -1,0 +1,15 @@
+1;Intel Core i5 10400F;1;95000
+2;AMD Ryzen 5 5600G;1;120000
+3;Disco HDD Seagate 1TB;2;50000
+4;Disco HDD Western Digital 2TB;2;75000
+5;Gabinete Sentey K20;3;40000
+6;Fuente Corsair 650W;4;85000
+7;Lectora DVD LG;5;25000
+8;Teclado Redragon Kumara;6;12000
+9;Mouse Logitech M185;7;4500
+10;Monitor Samsung 24";8;90000
+11;Router TP-Link Archer C6;9;28000
+12;Auriculares HyperX Cloud Stinger;10;18000
+13;Mouse Gamer Razer DeathAdder;11;25000
+14;Disco SSD Kingston 480GB;12;35000
+15;Cooler Master Hyper 212;14;15000
