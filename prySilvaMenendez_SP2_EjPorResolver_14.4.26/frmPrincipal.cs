@@ -14,7 +14,7 @@ namespace prySilvaMenendez_SP2_EjPorResolver_14_4_26
     public partial class frmPrincipal : Form
     {
         OleDbConnection cnn = new OleDbConnection(
-        "Provider=Microsoft.Jet.OLEDB.4.0;Data Source=Distribuidora.mdb"
+       @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=|DataDirectory|\Distribuidoraa.mdb"
         );
         public frmPrincipal()
         {
@@ -30,6 +30,7 @@ namespace prySilvaMenendez_SP2_EjPorResolver_14_4_26
         {
             try
             {
+                txtLog.AppendText("Iniciando Migración..." + Environment.NewLine);
                 cnn.Open();
                 OleDbCommand cmd = new OleDbCommand();
                 cmd.Connection = cnn;
@@ -108,6 +109,7 @@ namespace prySilvaMenendez_SP2_EjPorResolver_14_4_26
             }
             finally
             {
+                txtLog.AppendText("Migración Finalizada");
                 cnn.Close();
             }
         }

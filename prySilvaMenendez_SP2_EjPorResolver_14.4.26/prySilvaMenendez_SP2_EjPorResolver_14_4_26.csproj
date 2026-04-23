@@ -85,7 +85,7 @@
     <Content Include="Categorias.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="Distribuidora.mdb">
+    <Content Include="Distribuidoraa.mdb">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
